@@ -6,4 +6,6 @@ set total_points = 0,
     win_count    = 0,
     win_rate     = 0
 where id > 0;
-
+update prize_pool
+set balance = 0
+where id > 0;
